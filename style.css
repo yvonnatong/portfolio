@@ -1,0 +1,24 @@
+img {
+    display: block;
+}
+.posters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+}
+.posters img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+}
+/* Menu, shared by every page */
+nav {
+    display: flex;    
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+/* Debug: uncomment to check a page is linked to this file */
+/* body { background: pink; } */
